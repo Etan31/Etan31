@@ -11,7 +11,7 @@
    <p>🚀 Always Evolving | 💡 Problem Solver | 🎨 Responsive Design Expert</p>
    <p>- 🌱 I’m currently proficient in **Full-Stack Web Development.** </p>
     <p>- 👯 I’m looking to collaborate on **Open Source Projects**</p>
-   <p>- 📫 How to reach me <a href="mailto:tumbagatristanehron31@gmail.com">tumbagatristanehron31@gmail.com</a></p>
+   <p>- 📫 How to reach me <a href="mailto:tristan.ehron.tumbaga@gmail.com">tristan.ehron.tumbaga@gmail.com</a></p>
    <p>- 📄 Know about my experiences <a href="https://github.com/Etan31/resume_file/blob/5991ab67c9682be63599b9b02abc3455add10662/Tristan_Ehron_Tumbaga_Resume.pdf">Here is my Resume</a></p>
 </p>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=etan31&label=Profile%20views&color=0e75b6&style=flat" alt="etan31" /> </p>
