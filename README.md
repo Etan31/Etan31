@@ -22,7 +22,7 @@
    <a href="https://www.linkedin.com/in/tristan-ehron-tumbaga-b42478175/">
       <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
    </a>
-   <a href="[https://www.tristanehron.xyz/](https://etan31.github.io/Portfolio_using_react/)">
+   <a href="https://etan31.github.io/Portfolio_using_react/">
       <img src="https://img.shields.io/badge/Website-%23121011.svg?style=for-the-badge&logo=google-chrome&logoColor=white" />
    </a>
 </p>
