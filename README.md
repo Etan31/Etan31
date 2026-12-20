@@ -6,7 +6,7 @@
 <p align="left">
    <h3>I am a web developer who specializes in creating solid server-side solutions as well as exceptional websites. Building scalable, effective, and high-quality applications is my area of expertise, and I constantly provide amazing online experiences.</h3>
   <p align="right">
-   <img align="right" width="300" src="https://camo.githubusercontent.com/99b34ed299ad93581aeb11d7b5a0a358063f26305969cdc3fae6a22f0cd2d747/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3932363533372f73637265656e73686f74732f343530323932342f707974686f6e2d322e676966" alt="male coding image" />
+  
 </p>
    <p>🚀 Always Evolving | 💡 Problem Solver | 🎨 Responsive Design Expert</p>
    <p>- 🌱 I’m currently proficient in **Full-Stack Web Development.** </p>
@@ -22,7 +22,7 @@
    <a href="https://www.linkedin.com/in/tristan-ehron-tumbaga-b42478175/">
       <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
    </a>
-   <a href="https://www.tristanehron.xyz/">
+   <a href="[https://www.tristanehron.xyz/](https://etan31.github.io/Portfolio_using_react/)">
       <img src="https://img.shields.io/badge/Website-%23121011.svg?style=for-the-badge&logo=google-chrome&logoColor=white" />
    </a>
 </p>
