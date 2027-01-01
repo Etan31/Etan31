@@ -37,7 +37,7 @@
 
       
       
-      <rect class="" x="0" y="0" width="800" height="90" fill="#09090b" stroke="#27272a" stroke-width="1" rx="12" />
+      <rect class="" x="0" y="0" width="800" height="90" fill="#060606" stroke="#27272a" stroke-width="1" rx="12" />
       
       
     <text x="24" y="44" font-family="'Inter Tight', sans-serif" font-size="28" font-weight="300" fill="#f4f4f5">Tristan Ehron A. Tumbaga</text>
@@ -52,7 +52,7 @@
 
       
       
-      <rect class="" x="0" y="0" width="150" height="150" fill="#09090b" stroke="#27272a" stroke-width="1" rx="12" />
+      <rect class="" x="0" y="0" width="150" height="150" fill="#060606" stroke="#27272a" stroke-width="1" rx="12" />
       
       
     <clipPath id="avatar-clip-widget_1798811785440_1">
@@ -69,7 +69,7 @@
 
       
       
-      <rect class="" x="0" y="0" width="634" height="150" fill="#09090b" stroke="#27272a" stroke-width="1" rx="12" />
+      <rect class="" x="0" y="0" width="634" height="150" fill="#060606" stroke="#27272a" stroke-width="1" rx="12" />
       
       
     <text x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ BIOGRAPHY ]</text>
@@ -148,7 +148,7 @@
         </style>
       
       
-      <rect class="" x="0" y="0" width="556" height="124" fill="#09090b" stroke="#27272a" stroke-width="1" rx="12" />
+      <rect class="" x="0" y="0" width="556" height="124" fill="#060606" stroke="#27272a" stroke-width="1" rx="12" />
       
       
     <text class="anim-target" x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2" style="animation-delay: 0ms; transform-origin: center;">[ TECHNOLOGIES &amp; SKILLS ]</text>
@@ -162,7 +162,7 @@
 
       
       
-      <rect class="" x="0" y="0" width="390" height="210" fill="#09090b" stroke="#27272a" stroke-width="1" rx="12" />
+      <rect class="" x="0" y="0" width="390" height="210" fill="#060606" stroke="#27272a" stroke-width="1" rx="12" />
       
       
     <text x="24" y="32" font-family="&apos;Inter Tight&apos;, sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ GITHUB README STATS ]</text>
@@ -349,7 +349,7 @@
 
       
       
-      <rect class="" x="0" y="0" width="390" height="210" fill="#09090b" stroke="#27272a" stroke-width="1" rx="12" />
+      <rect class="" x="0" y="0" width="390" height="210" fill="#060606" stroke="#27272a" stroke-width="1" rx="12" />
       
       
     <text x="24" y="32" font-family="&apos;Inter Tight&apos;, sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ GITHUB STREAK STATS ]</text>
@@ -530,7 +530,7 @@
         </style>
       
       
-      <rect class="" x="0" y="0" width="800" height="48" fill="#09090b" stroke="#27272a" stroke-width="0" rx="12" />
+      <rect class="" x="0" y="0" width="800" height="48" fill="#060606" stroke="#27272a" stroke-width="0" rx="12" />
       
       
     <rect class="anim-target" x="0" y="0" width="800" height="48" fill="#00000000" style="animation-delay: 0ms; transform-origin: center;" />
