@@ -97,8 +97,8 @@
         "animationDuration": 1000,
         "animationEasing": "ease-in-out",
         "lockAspectRatio": true,
-        "accentColor": "github-auto",
-        "textColor": "github-auto"
+        "accentColor": "#0d1117",
+        "textColor": "#0d1117"
       },
       "locked": false,
       "visible": true,
@@ -177,7 +177,7 @@
   "templateId": "bento_grid",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798813017102_khu2y",
-    "updatedAt": "2027-01-01T14:17:00.055Z"
+    "revision": "rev_1798813083388_boxve",
+    "updatedAt": "2027-01-01T14:18:08.061Z"
   }
 }
