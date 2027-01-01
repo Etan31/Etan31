@@ -172,12 +172,12 @@
     "padding": 24,
     "themeMode": "dark",
     "templateStyle": "bento_grid",
-    "transparentBackground": false
+    "transparentBackground": true
   },
   "templateId": "bento_grid",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798813083388_boxve",
-    "updatedAt": "2027-01-01T14:18:08.061Z"
+    "revision": "rev_1798813155105_a5mbr",
+    "updatedAt": "2027-01-01T14:19:19.843Z"
   }
 }
