@@ -1,0 +1,182 @@
+{
+  "username": "Etan31",
+  "widgets": [
+    {
+      "widgetId": "header",
+      "name": "Header Widget",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 800,
+        "height": 90
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 1,
+      "instanceId": "widget_1798811785440_0"
+    },
+    {
+      "widgetId": "avatar",
+      "name": "Avatar Widget",
+      "position": {
+        "x": 0,
+        "y": 106
+      },
+      "size": {
+        "width": 150,
+        "height": 150
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 2,
+      "instanceId": "widget_1798811785440_1"
+    },
+    {
+      "widgetId": "bio",
+      "name": "Bio Widget",
+      "position": {
+        "x": 166,
+        "y": 106
+      },
+      "size": {
+        "width": 634,
+        "height": 150
+      },
+      "config": {
+        "customBlog": "https://www.tristan-ehron.xyz/"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 3,
+      "instanceId": "widget_1798811785440_2"
+    },
+    {
+      "widgetId": "tech-stack",
+      "name": "Tech-stack Widget",
+      "position": {
+        "x": 122,
+        "y": 272
+      },
+      "size": {
+        "width": 556,
+        "height": 124
+      },
+      "config": {
+        "selectedTechs": [
+          "nodejs",
+          "express",
+          "postgres",
+          "mongodb",
+          "docker",
+          "js",
+          "bash",
+          "react",
+          "vite",
+          "supabase",
+          "firebase",
+          "html",
+          "css",
+          "github",
+          "git",
+          "gcp",
+          "aws",
+          "vercel",
+          "figma",
+          "postman",
+          "githubactions",
+          "npm",
+          "pnpm",
+          "notion"
+        ],
+        "animationType": "fade-in",
+        "animationPreviewKey": 1,
+        "animationDuration": 1000,
+        "animationEasing": "ease-in-out",
+        "lockAspectRatio": true,
+        "accentColor": "github-auto",
+        "textColor": "github-auto"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 4,
+      "instanceId": "widget_1798811785440_3"
+    },
+    {
+      "widgetId": "github-readme-stats",
+      "name": "Github-readme-stats Widget",
+      "position": {
+        "x": 0,
+        "y": 428
+      },
+      "size": {
+        "width": 390,
+        "height": 210
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 5,
+      "instanceId": "widget_1798811785440_4"
+    },
+    {
+      "widgetId": "streak-stats",
+      "name": "Streak-stats Widget",
+      "position": {
+        "x": 410,
+        "y": 428
+      },
+      "size": {
+        "width": 390,
+        "height": 210
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 6,
+      "instanceId": "widget_1798811785440_5"
+    },
+    {
+      "widgetId": "footer",
+      "name": "Footer Widget",
+      "position": {
+        "x": 0,
+        "y": 662
+      },
+      "size": {
+        "width": 800,
+        "height": 48
+      },
+      "config": {
+        "hideBorder": true,
+        "hideDecorations": false,
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7,
+      "instanceId": "widget_1798811785440_6"
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#09090b",
+    "textColor": "#f4f4f5",
+    "accentColor": "#a1a1aa",
+    "borderColor": "#27272a",
+    "fontFamily": "'Inter Tight', sans-serif",
+    "borderRadius": 12,
+    "padding": 24,
+    "themeMode": "dark",
+    "templateStyle": "bento_grid"
+  },
+  "templateId": "bento_grid",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1798812948710_jjx9m",
+    "updatedAt": "2027-01-01T14:15:52.696Z"
+  }
+}
