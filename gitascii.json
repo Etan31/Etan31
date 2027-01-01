@@ -164,20 +164,20 @@
   ],
   "globalStyles": {
     "backgroundColor": "#060606",
-    "textColor": "#f4f4f5",
-    "accentColor": "#a1a1aa",
+    "textColor": "#ffffff",
+    "accentColor": "#ffffff",
     "borderColor": "#27272a",
-    "fontFamily": "'Inter Tight', sans-serif",
+    "fontFamily": "JetBrains Mono",
     "borderRadius": 12,
     "padding": 24,
     "themeMode": "dark",
     "templateStyle": "bento_grid",
-    "transparentBackground": true
+    "transparentBackground": false
   },
   "templateId": "bento_grid",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798813155105_a5mbr",
-    "updatedAt": "2027-01-01T14:19:19.843Z"
+    "revision": "rev_1798813244464_9e7to",
+    "updatedAt": "2027-01-01T14:20:48.117Z"
   }
 }
