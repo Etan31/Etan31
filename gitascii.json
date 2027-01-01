@@ -12,7 +12,9 @@
         "width": 800,
         "height": 90
       },
-      "config": {},
+      "config": {
+        "backgroundColor": "#212830"
+      },
       "locked": false,
       "visible": true,
       "zIndex": 1,
@@ -47,7 +49,10 @@
         "height": 150
       },
       "config": {
-        "customBlog": "https://www.tristan-ehron.xyz/"
+        "customBlog": "https://www.tristan-ehron.xyz/",
+        "backgroundColor": "#212830",
+        "textColor": "#f0f0f0",
+        "borderColor": "#0d1117"
       },
       "locked": false,
       "visible": true,
@@ -98,7 +103,10 @@
         "animationEasing": "ease-in-out",
         "lockAspectRatio": true,
         "accentColor": "#0d1117",
-        "textColor": "#0d1117"
+        "textColor": "#0d1117",
+        "backgroundColor": "#212830",
+        "theme": "dark",
+        "showTitle": true
       },
       "locked": false,
       "visible": true,
@@ -116,7 +124,10 @@
         "width": 390,
         "height": 210
       },
-      "config": {},
+      "config": {
+        "backgroundColor": "#212830",
+        "borderColor": "#00ffff"
+      },
       "locked": false,
       "visible": true,
       "zIndex": 5,
@@ -133,7 +144,10 @@
         "width": 390,
         "height": 210
       },
-      "config": {},
+      "config": {
+        "backgroundColor": "#212830",
+        "borderColor": "#00ffff"
+      },
       "locked": false,
       "visible": true,
       "zIndex": 6,
@@ -163,11 +177,11 @@
     }
   ],
   "globalStyles": {
-    "backgroundColor": "#060606",
+    "backgroundColor": "#212830",
     "textColor": "#ffffff",
     "accentColor": "#ffffff",
     "borderColor": "#27272a",
-    "fontFamily": "JetBrains Mono",
+    "fontFamily": "Fira Code",
     "borderRadius": 12,
     "padding": 24,
     "themeMode": "dark",
@@ -177,7 +191,7 @@
   "templateId": "bento_grid",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798813244464_9e7to",
-    "updatedAt": "2027-01-01T14:20:48.117Z"
+    "revision": "rev_1798813502557_pthnh",
+    "updatedAt": "2027-01-01T14:25:07.145Z"
   }
 }
